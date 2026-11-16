@@ -1,0 +1,179 @@
+/* global*/
+* {
+  box-sizing: border-box;
+  text-align: center;
+}
+/* element */
+p {
+  font-size: 15px;
+}
+
+::selection {
+  background-color: darkgreen;
+  color: white;
+}
+
+/* nav */
+nav {
+  position: sticky;
+  top: 0;
+  background-color: darkred;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0 16px;
+}
+
+nav a {
+  display: block;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #600000;
+  font-weight: bold;
+}
+
+nav ul li:last-child,
+nav p {
+  margin-left: auto;
+  color: white;
+  font-weight: bold;
+}
+
+
+/* div and others */
+div {
+  background-color: ghostwhite;
+  border: solid darkgreen;
+  border-width: 2px 3px;
+}
+
+#Important,
+#Secondmost,
+#Least {
+  width: 80%;
+  max-width: 600px;
+  margin: 16px auto;
+  padding: 8px 12px 8px 4px;
+  text-align: left;
+}
+
+.Important2 {
+  width: 300px;
+  margin: 16px;
+  padding: 2px 9px 1px;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid darkred;
+  width: 80%;
+  max-width: 600px;
+  margin: 16px auto;
+}
+
+strong,
+#modify {
+  display: block;
+  width: fit-content;
+  margin: 8px 0 8px 9px;
+  border-radius: 3px;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+strong {
+  min-width: 150px;
+  padding: 4px 10px;
+  background-color: #f0f0f0;
+  border-left: 4px solid darkred;
+  color: #222;
+}
+
+strong:hover {
+  background-color: pink;
+  color: darkred;
+}
+
+#modify {
+  min-width: 50px;
+  padding: 2px 5px;
+  background-color: mediumseagreen;
+  border-left: 4px solid darkgreen;
+  color: white;
+  font-family: fantasy;
+}
+
+mark {
+  color: inherit;
+  background-color: #dcdcdc;
+  font-size: 12px;
+  font-family: monospace;
+  padding: 1px;
+  margin: 0 5px;
+}
+
+small mark {
+  font-size: 7px;
+}
+
+/* link */
+a { text-decoration: none; }
+
+
+a:link {
+  color: white;
+}
+
+a:visited {
+  color: gray;
+}
+
+a:hover {
+  background-color: darkred;
+  color: white;
+}
+
+a[href*="sticknodes"] {
+  color: lightcoral;
+}
+
+a[href*="sticknodes"]:hover {
+  color: white;
+  font-weight: bold;
+}
+
+a:visited strong { color: black; }
+
+
+/* targets */
+div:target {
+  background-color: #fff3f3;
+  color: #4a0000;
+  border: 5px solid maroon;
+  border-radius: 4px;
+}
+
+div:target mark,
+div:target strong, div:target #modify {
+  background-color: darkred;
+  color: white;
+}
+
+div:target strong, div:target #modify {
+  border-left: 4px solid pink
+}
+
+mark:target {
+  background-color: darkred;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-weight: bold;
+}
